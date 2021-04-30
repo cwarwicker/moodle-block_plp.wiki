@@ -1,6 +1,6 @@
 # Permissions to view PLPs
 
-Permissions in the block_plp plugin are, - at heart - driven by the same capability system as all plugins in Moodle. However, there is some key language which is different, as there are different 'roles' within the PLP system, which do not map to actual Moodle roles by name. These roles are loosely defined, and exist in name only, but they are used to differentiate different types of users, and will be referenced in the documentation and in some areas of the plugin.
+Permissions in the block_plp plugin are - at heart - driven by the same capability system as all plugins in Moodle. However, there is some key language which is different, as there are different 'roles' within the PLP system, which do not map to actual Moodle roles by name. These roles are loosely defined, and exist in name only, but they are used to differentiate different types of users, and will be referenced in the documentation and in some areas of the plugin.
 
 In the PLP we have the following 'roles':
 
