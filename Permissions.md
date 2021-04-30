@@ -17,8 +17,6 @@ PLP Manager - A PLP manager is any user who should have special permissions to v
 External - TODO
 
 
-***
-
 # Confidentiality
 
 TODO
