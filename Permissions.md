@@ -1,4 +1,4 @@
-# Permissions
+# Permissions to view PLPs
 
 Permissions in the block_plp plugin are, - at heart - driven by the same capability system as all plugins in Moodle. However, there is some key language which is different, as there are different 'roles' within the PLP system, which do not map to actual Moodle roles by name. These roles are loosely defined, and exist in name only, but they are used to differentiate different types of users, and will be referenced in the documentation and in some areas of the plugin.
 
@@ -15,6 +15,28 @@ For the following examples, assume we are trying to view the PLP of a user calle
 **PLP Manager** - A PLP manager is any user who should have special permissions to view all user's PLPs, and is defined as any user with the `block_plp:view_any` capability on the system context.
 
 **External** - TODO
+
+
+# Permissions within PLP plugins
+
+Because most of the PLP plugins are not hard-coded and are built using a custom plugin form, there cannot be hard-coded capabilities to control different aspects of the plugins.
+
+For example, if we had a PLP plugin called "Targets" which contained a form to allow the creation of SMART targets for a user - that is all created through the GUI and not hard-coded in any way, but we still need a way to define who can do what *inside* the Targets plugin. For example, who can add new targets, who can edit them, who can delete them, etc... This is where those PLP roles mentioned above come in.
+
+On the plugin's configuration page (so in this example, the Targets configuration page) there is a table of permissions, mapped to these PLP roles. We can then define who can do each of these actions. 
+
+For example, if we want Teachers and Personal Tutors to be able to `add` new targets to a user's PLP, but not the user themselves or the PLP managers, we could set something like:
+
+| Role           | Add | Edit | Delete |
+|----------------|-----|------|--------|
+| User           | NO  | NO   | NO     |
+| Teacher        | YES | YES  | YES    |
+| Personal Tutor | YES | YES  | YES    |
+| PLP Manager    | NO  | NO   | NO     |
+
+These permission rules can be made more complex, if you need logic which is more in-depth than simply checking the role.
+
+TODO
 
 
 # Confidentiality
